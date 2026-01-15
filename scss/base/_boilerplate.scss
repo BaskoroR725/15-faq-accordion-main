@@ -1,0 +1,23 @@
+@use '../abstracts/variables';
+
+body {
+  margin: 0;
+  font-family: var(--ff-base);
+  background-color: var(--clr-purple-100);
+
+  // Background Pattern
+  background-image: url('../assets/images/background-pattern-mobile.svg');
+  background-repeat: no-repeat;
+  background-size: 100% auto;
+  background-position: top center;
+
+  // Layout centering
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 1.5rem;
+
+  @media (min-width: 48rem) { // Sekitar 768px ke atas
+    background-image: url('../assets/images/background-pattern-desktop.svg');
+  }
+}

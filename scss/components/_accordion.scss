@@ -1,0 +1,62 @@
+@use "../abstracts/variables";
+
+.accordion {
+  border-bottom: 1px solid var(--clr-purple-100);
+
+  &:last-child {
+    border-bottom: none;
+  }
+
+  &[open] {
+    .accordion__question::after {
+      background-image: url("../assets/images/icon-minus.svg");
+    }
+  }
+
+  &__question {
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-block: 1.5rem;
+    cursor: pointer;
+    font-weight: var(--fw-semibold);
+    color: var(--clr-purple-950);
+    transition: color 0.3s ease;
+
+    &:hover {
+      color: var(--clr-purple-600);
+    }
+
+    // Menghilangkan marker default di Safari
+    &::-webkit-details-marker {
+      display: none;
+    }
+
+    &::after {
+      content: "";
+      width: 30px;
+      height: 30px;
+      display: inline-block;
+      background-image: url("../assets/images/icon-plus.svg");
+      background-repeat: no-repeat;
+      background-position: center;
+      background-size: contain;
+      flex-shrink: 0;
+    }
+
+    // Saat <details> dalam keadaan open, ganti icon jadi minus
+
+    &__answer {
+      padding-bottom: 1.5rem;
+      color: var(--clr-purple-600);
+      line-height: 1.5;
+      font-size: 0.9rem;
+    }
+  }
+
+  &__question:focus-visible {
+    outline: 2px dashed var(--clr-purple-600);
+    outline-offset: 5px;
+  }
+}

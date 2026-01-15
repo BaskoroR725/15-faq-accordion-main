@@ -5,6 +5,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
 
   <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Roboto:ital,wght@0,100..900;1,100..900&family=Rubik:ital,wght@0,300..900;1,300..900&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
   
   <title>Frontend Mentor | FAQ accordion</title>
 
@@ -15,14 +21,31 @@
   </style>
 </head>
 <body>
+  <main class='faq'>
+    <header class='faq__header'>
+      <img src="./assets/images/icon-star.svg" alt="" aria-hidden='true' class='faq__icon'>
+      <h1 class='faq__title'>FAQs</h1>
+    </header>
 
-  FAQs
-
-  What is Frontend Mentor, and how will it help me?
-
-  Frontend Mentor offers realistic coding challenges to help developers improve their 
+    <section class='faq__content'>
+      <details class='accordion'>
+        <summary class='accordion__question'>
+          What is Frontend Mentor, and how will it help me?
+        </summary>
+        <div class='accordion__answer'>
+          <p>
+              Frontend Mentor offers realistic coding challenges to help developers improve their 
   frontend coding skills with projects in HTML, CSS, and JavaScript. It's suitable for 
   all levels and ideal for portfolio building.
+
+          </p>
+        </div>
+      </details>
+    </section>
+  </main>
+
+  
+
 
   Is Frontend Mentor free?
 
@@ -40,9 +63,9 @@
   channel where you can ask questions and seek support from other community members.
 
   
-  <div class="attribution">
+  <footer class="attribution">
     Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>. 
-    Coded by <a href="#">Your Name Here</a>.
-  </div>
+    Coded by <a href="https://github.com/BaskoroR725/">Baskoro Ramadhan</a>.
+  </footer>
 </body>
 </html>

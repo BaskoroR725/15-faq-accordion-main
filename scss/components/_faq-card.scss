@@ -1,0 +1,30 @@
+@use '../abstracts/variables';
+
+.faq {
+  background-color: var(--clr-white);
+  width: 100%;
+  max-width: 37.5rem; //600px
+  padding: 1.5rem;
+  border-radius: 1rem;
+  box-shadow: 0 2rem 3rem rgba(0, 0, 0, 0.1);
+  margin-block: 2rem;
+
+  &__header {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    margin-bottom: 1.5rem;
+  }
+
+  &__icon {
+    width: 2.5rem;
+    height: auto;
+  }
+
+  &__title {
+    font-size: clamp(2rem, 8vw, 3.5rem);
+    color: var(--clr-purple-950);
+    font-weight: var(--fw-bold);
+  }
+
+}
