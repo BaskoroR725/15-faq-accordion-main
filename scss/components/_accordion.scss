@@ -10,6 +10,7 @@
   &[open] {
     .accordion__question::after {
       background-image: url("../assets/images/icon-minus.svg");
+      transform: rotate(180deg);
     }
   }
 
@@ -43,6 +44,7 @@
       background-position: center;
       background-size: contain;
       flex-shrink: 0;
+      transition: transform 0.3s ease, background-image 0.2s ease;
     }
 
     // Saat <details> dalam keadaan open, ganti icon jadi minus

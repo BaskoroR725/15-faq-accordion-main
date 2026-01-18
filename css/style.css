@@ -15,6 +15,12 @@
   box-sizing: border-box;
 }
 
+html, body {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
 body {
   margin: 0;
   font-family: var(--ff-base);
@@ -31,7 +37,29 @@ body {
 @media (min-width: 48rem) {
   body {
     background-image: url("../assets/images/background-pattern-desktop.svg");
+    background-size: 100vw auto;
+    background-position: top center;
+    display: grid;
+    place-items: center;
+    padding: 1.5rem;
   }
+}
+
+.attribution {
+  font-size: 0.75rem;
+  text-align: center;
+  padding-block: 2rem;
+  color: var(--clr-purple-600);
+}
+.attribution a {
+  color: var(--clr-purple-950);
+  text-decoration: none;
+  font-weight: var(--fw-bold);
+  transition: color 0.3s ease;
+}
+.attribution a:hover {
+  text-decoration: none;
+  color: var(--clr-purple-600);
 }
 
 .faq {
@@ -54,9 +82,10 @@ body {
   height: auto;
 }
 .faq__title {
-  font-size: clamp(2rem, 8vw, 3.5rem);
+  font-size: clamp(2.5rem, 6vw, 3.5rem);
   color: var(--clr-purple-950);
   font-weight: var(--fw-bold);
+  margin: 0;
 }
 
 .accordion {
@@ -67,6 +96,7 @@ body {
 }
 .accordion[open] .accordion__question::after {
   background-image: url("../assets/images/icon-minus.svg");
+  transform: rotate(180deg);
 }
 .accordion__question {
   list-style: none;
@@ -95,6 +125,7 @@ body {
   background-position: center;
   background-size: contain;
   flex-shrink: 0;
+  transition: transform 0.3s ease, background-image 0.2s ease;
 }
 .accordion__question__answer {
   padding-bottom: 1.5rem;

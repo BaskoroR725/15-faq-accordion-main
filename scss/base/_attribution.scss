@@ -1,0 +1,18 @@
+.attribution {
+  font-size: 0.75rem;
+  text-align: center;
+  padding-block: 2rem;
+  color: var(--clr-purple-600);
+
+  a {
+    color: var(--clr-purple-950);
+    text-decoration: none;
+    font-weight: var(--fw-bold);
+    transition: color 0.3s ease;
+
+    &:hover {
+      text-decoration: none;
+      color: var(--clr-purple-600);
+    }
+  }
+}
